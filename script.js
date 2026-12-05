@@ -10,7 +10,7 @@
   //  CONSTANTS
   // ═══════════════════════════════════════
   var BIRTH_YEAR = 2006;
-  var BIRTH_MONTH = 10.; // January (0-indexed)
+  var BIRTH_MONTH = 10; // January (0-indexed)
   var BIRTH_DAY = 19;
   var GITHUB_USERNAME = 'Rajas36';
 
